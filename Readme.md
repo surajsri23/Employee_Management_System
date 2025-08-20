@@ -2,11 +2,6 @@
 
 A beginner-friendly web application for managing employee records, built with core PHP and MySQL. This project demonstrates fundamental CRUD (Create, Read, Update, Delete) operations in a clean and simple interface.
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
@@ -50,7 +45,7 @@ Make sure you have a local server environment installed. We recommend using **XA
 1.  **Clone the Repository**
     Open your terminal or command prompt and run:
     ```bash
-    git clone [https://github.com/](https://github.com/)surajsri23/Employee_Management_System.git
+    https://github.com/surajsri23/Employee_Management_System.git
     cd Employee_Management_System
     ```
 
@@ -102,14 +97,7 @@ employee-management-system/
 
 ---
 
-## 📸 Screenshots
 
-*(Add a few screenshots of your running application here to showcase its features)*
-
-**Example:**
-`![EMS Homepage](link-to-your-screenshot.png)`
-
----
 
 ## 🚀 Future Enhancements
 
